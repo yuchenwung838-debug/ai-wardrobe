@@ -1,0 +1,15 @@
+{
+  "$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name":"ai-wardrobe",
+  "version":"0.1.0",
+  "author":{"name":"YC AI Studio"},
+  "license":"MIT",
+  "description":"用角色參考照搭配圖庫服裝與姿勢，在聊天中試穿，將核定造型匯出成可攜的穿搭卡。",
+  "extensions":{"com.openai":{"interface":{
+    "displayName":"AI Wardrobe｜專屬衣帽間",
+    "shortDescription":"替角色試穿新衣、換姿勢、收藏穿搭卡",
+    "longDescription":"使用你提供的角色圖，從 AI Pose Gallery 挑選服裝與動作。在支援生圖的聊天中試穿，確認喜歡後匯出 JSON 穿搭卡，下次帶著卡片和參考照繼續搭配。",
+    "developerName":"YC AI Studio","category":"Creativity","capabilities":["Interactive"],
+    "defaultPrompt":["幫我的角色隨機搭配一套衣服和姿勢。","保留這件衣服，換成雨後街頭的側身照。","把剛才那套收進穿搭卡。"]
+  }}}
+}
